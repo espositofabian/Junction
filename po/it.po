@@ -1,0 +1,375 @@
+# ITALIAN TRANSLATION FOR JUNCTION.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the re.sonny.Junction package.
+# ALBANO BATTISTELLA <ALBANO_BATTISTELLA@HOTMAIL.COM>, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: re.sonny.Junction\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 22:02+0200\n"
+"PO-Revision-Date: 2026-12-10 12:00+0100\n"
+"Last-Translator: albanobattistella <albano_battistella@hotmail.com>\n"
+"Language-Team: Italian <https://hosted.weblate.org/projects/junction/junction/it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.11-dev\n"
+
+#. TRANSLATORS: Do NOT translate
+#: data/re.sonny.Junction.desktop:3 data/re.sonny.Junction.metainfo.xml:5
+msgid "Junction"
+msgstr "Junction"
+
+#: data/re.sonny.Junction.desktop:4 data/re.sonny.Junction.metainfo.xml:12
+msgid "Application chooser"
+msgstr "Selettore di applicazioni"
+
+#. TRANSLATORS: Do NOT translate
+#: data/re.sonny.Junction.desktop:12
+msgid "Choosy;BrowserChooser;Braus;Browserosaurus;Finicky;Buffet;OpenIn;BrowserSelect;"
+msgstr "Choosy;BrowserChooser;Braus;Browserosaurus;Finicky;Buffet;OpenIn;BrowserSelect;"
+
+#: data/re.sonny.Junction.metainfo.xml:7
+msgid "Sonny Piers"
+msgstr "Sonny Piers"
+
+#: data/re.sonny.Junction.metainfo.xml:15
+msgid "Junction pops up automatically when you open a file or link in another app. Use the mouse or keyboard navigation to choose which app you want to open it with."
+msgstr "Junction appare automaticamente quando apri un file o un collegamento da un'altra applicazione. Usa il mouse o la tastiera per scegliere l'applicazione con cui aprirlo."
+
+#: data/re.sonny.Junction.metainfo.xml:19
+msgid "Features:"
+msgstr "Funzionalità:"
+
+#: data/re.sonny.Junction.metainfo.xml:21
+msgid "Choose the app to open with"
+msgstr "Scegli l'applicazione con cui aprire"
+
+#: data/re.sonny.Junction.metainfo.xml:22
+msgid "Show the location before opening"
+msgstr "Mostra la posizione prima dell'apertura"
+
+#: data/re.sonny.Junction.metainfo.xml:23
+msgid "Edit the URL before opening"
+msgstr "Modifica l'URL prima di aprire"
+
+#: data/re.sonny.Junction.metainfo.xml:24
+msgid "Show a hint for insecure links"
+msgstr "Mostra un avviso per i collegamenti non sicuri"
+
+#: data/re.sonny.Junction.metainfo.xml:25
+msgid "Keyboard navigation"
+msgstr "Navigazione da tastiera"
+
+#: data/re.sonny.Junction.metainfo.xml:26
+msgid "Supports desktop actions on right click"
+msgstr "Supporta le azioni dell'applicazione con il clic destro"
+
+#: data/re.sonny.Junction.metainfo.xml:27
+msgid "Middle Click or Ctrl + Click to open in multiple applications"
+msgstr "Clic centrale o Ctrl + clic per aprire in più applicazioni"
+
+#: data/re.sonny.Junction.metainfo.xml:28
+msgid "Linux Mobile support"
+msgstr "Supporto per Linux Mobile"
+
+#: data/re.sonny.Junction.metainfo.xml:41
+msgid "Choose the browser to open the link with"
+msgstr "Scegli il browser con cui aprire il collegamento"
+
+#: data/re.sonny.Junction.metainfo.xml:47
+msgid "Choose the application to open the image with"
+msgstr "Scegli l'applicazione con cui aprire l'immagine"
+
+#: data/re.sonny.Junction.metainfo.xml:53
+msgid "Junction supports Linux mobile"
+msgstr "Junction supporta Linux Mobile"
+
+#: data/re.sonny.Junction.metainfo.xml:61
+msgid "Use GNOME 51"
+msgstr "Usa GNOME 51"
+
+#: data/re.sonny.Junction.metainfo.xml:62
+msgid "Follow system color scheme and accent color"
+msgstr "Segue lo schema di colori e il colore di risalto del sistema"
+
+#: data/re.sonny.Junction.metainfo.xml:63
+msgid "Remove duplicate hover background"
+msgstr "Rimosso lo sfondo duplicato al passaggio del mouse"
+
+#: data/re.sonny.Junction.metainfo.xml:64
+msgid "Fix \"Test Junction\" in welcome window"
+msgstr "Corretto «Prova Junction» nella finestra di benvenuto"
+
+#: data/re.sonny.Junction.metainfo.xml:71
+msgid "Made faster by running in the background"
+msgstr "Più veloce grazie all'esecuzione in background"
+
+#: data/re.sonny.Junction.metainfo.xml:72
+msgid "Implement startup notification"
+msgstr "Implementata la notifica di avvio"
+
+#: data/re.sonny.Junction.metainfo.xml:73
+msgid "Fix launch on some exotic platforms"
+msgstr "Corretto l'avvio su alcune piattaforme insolite"
+
+#: data/re.sonny.Junction.metainfo.xml:74
+msgid "Fix app name text size/style"
+msgstr "Corretti dimensione e stile del nome delle applicazioni"
+
+#: data/re.sonny.Junction.metainfo.xml:81
+msgid "Fix discovery of system flatpaks"
+msgstr "Corretto il rilevamento dei Flatpak di sistema"
+
+#: data/re.sonny.Junction.metainfo.xml:82
+msgid "Fix discovery of system snaps"
+msgstr "Corretto il rilevamento degli Snap di sistema"
+
+#: data/re.sonny.Junction.metainfo.xml:89
+msgid "Avoid duplicate entries"
+msgstr "Evitate le voci duplicate"
+
+#: data/re.sonny.Junction.metainfo.xml:90
+msgid "Remove \"View All\" button"
+msgstr "Rimosso il pulsante «Mostra tutto»"
+
+#: data/re.sonny.Junction.metainfo.xml:91
+msgid "Use GNOME 49"
+msgstr "Usa GNOME 49"
+
+#: data/re.sonny.Junction.metainfo.xml:98
+msgid "Restore behavior of listing by most recently used"
+msgstr "Ripristinato l'ordinamento per utilizzo più recente"
+
+#: data/re.sonny.Junction.metainfo.xml:99
+msgid "Use GNOME 47"
+msgstr "Usa GNOME 47"
+
+#: data/re.sonny.Junction.metainfo.xml:106
+msgid "Improve mobile support / portrait layout"
+msgstr "Migliorato il supporto mobile e il layout verticale"
+
+#: data/re.sonny.Junction.metainfo.xml:107
+msgid "Improve touch support, long press will show dektop actions"
+msgstr "Migliorato il supporto touch: una pressione prolungata mostra le azioni dell'applicazione"
+
+#: data/re.sonny.Junction.metainfo.xml:108
+msgid "Fix an issue with encoded characters in URLs"
+msgstr "Corretto un problema con i caratteri codificati negli URL"
+
+#: data/re.sonny.Junction.metainfo.xml:109
+msgid "Use GNOME 46"
+msgstr "Usa GNOME 46"
+
+#: data/re.sonny.Junction.metainfo.xml:116
+msgid "Support multiple lines of options (scroll)"
+msgstr "Supporto per più righe di opzioni (scorrimento)"
+
+#: data/re.sonny.Junction.metainfo.xml:117
+msgid "Support mobile form factors"
+msgstr "Supporto per i dispositivi mobili"
+
+#: data/re.sonny.Junction.metainfo.xml:118
+msgid "Add a close button"
+msgstr "Aggiunto un pulsante di chiusura"
+
+#: data/re.sonny.Junction.metainfo.xml:119
+msgid "Make the window temporarily resizable"
+msgstr "Finestra temporaneamente ridimensionabile"
+
+#: data/re.sonny.Junction.metainfo.xml:120
+msgid "Use GNOME 44"
+msgstr "Usa GNOME 44"
+
+#: data/re.sonny.Junction.metainfo.xml:127
+msgid "Use GNOME 43"
+msgstr "Usa GNOME 43"
+
+#: data/re.sonny.Junction.metainfo.xml:128
+msgid "Fix the list of recommended applications"
+msgstr "Corretto l'elenco delle applicazioni consigliate"
+
+#: data/re.sonny.Junction.metainfo.xml:129
+msgid "Fix broken icons for some applications"
+msgstr "Corrette le icone mancanti di alcune applicazioni"
+
+#: data/re.sonny.Junction.metainfo.xml:130
+msgid "Improve internals"
+msgstr "Miglioramenti interni"
+
+#: data/re.sonny.Junction.metainfo.xml:137
+msgid "Add an option \"Reveal in Folder\" for files"
+msgstr "Aggiunta l'opzione «Mostra nella cartella» per i file"
+
+#: data/re.sonny.Junction.metainfo.xml:138
+msgid "Reveal document portal file paths"
+msgstr "Mostrati i percorsi reali dei file del portale documenti"
+
+#: data/re.sonny.Junction.metainfo.xml:139
+msgid "Bug fix for desktop actions"
+msgstr "Correzione di bug per le azioni dell'applicazione"
+
+#: data/re.sonny.Junction.metainfo.xml:140
+msgid "Bug fix when opening with Libreoffice"
+msgstr "Correzione di bug durante l'apertura con Libreoffice"
+
+#: data/re.sonny.Junction.metainfo.xml:147
+msgid "Support desktop actions"
+msgstr "Supporto per le azioni dell'applicazione"
+
+#: data/re.sonny.Junction.metainfo.xml:148
+msgid "Support snap applications"
+msgstr "Supporto per le applicazioni Snap"
+
+#: data/re.sonny.Junction.metainfo.xml:155
+#: data/re.sonny.Junction.metainfo.xml:172
+msgid "Improve design"
+msgstr "Migliorato il design"
+
+#: data/re.sonny.Junction.metainfo.xml:156
+msgid "New icon"
+msgstr "Nuova icona"
+
+#: data/re.sonny.Junction.metainfo.xml:157
+msgid "Add a x-junction:// protocol API"
+msgstr "Aggiunta un'API tramite il protocollo x-junction://"
+
+#: data/re.sonny.Junction.metainfo.xml:158
+msgid "Do not automatically set as default application"
+msgstr "Non si imposta più automaticamente come applicazione predefinita"
+
+#: data/re.sonny.Junction.metainfo.xml:159
+msgid "Fix missing options"
+msgstr "Corrette le opzioni mancanti"
+
+#: data/re.sonny.Junction.metainfo.xml:160
+msgid "Limit the number of options to 4"
+msgstr "Limitato a 4 il numero di opzioni"
+
+#: data/re.sonny.Junction.metainfo.xml:161
+msgid "Add an option to open with any application"
+msgstr "Aggiunta un'opzione per aprire con qualsiasi applicazione"
+
+#: data/re.sonny.Junction.metainfo.xml:162
+msgid "Add a System Information panel in the about dialog"
+msgstr "Aggiunto un pannello Informazioni di sistema nella finestra Informazioni"
+
+#: data/re.sonny.Junction.metainfo.xml:169
+msgid "Fix for applications that do not support URIs"
+msgstr "Corrette le applicazioni che non supportano gli URI"
+
+#: data/re.sonny.Junction.metainfo.xml:170
+msgid "Add an option to display application names"
+msgstr "Aggiunta un'opzione per mostrare i nomi delle applicazioni"
+
+#: data/re.sonny.Junction.metainfo.xml:171
+msgid "Add a menu button"
+msgstr "Aggiunto un pulsante del menu"
+
+#: data/re.sonny.Junction.metainfo.xml:173
+msgid "Improve keyboard usage"
+msgstr "Migliorato l'uso da tastiera"
+
+#: data/re.sonny.Junction.metainfo.xml:174
+msgid "Improve CLI usage"
+msgstr "Migliorato l'uso da riga di comando"
+
+#: data/re.sonny.Junction.metainfo.xml:175
+msgid "Support opening multiple URIs"
+msgstr "Supporto per l'apertura di più URI"
+
+#: data/re.sonny.Junction.metainfo.xml:176
+msgid "Support D-Bus activation"
+msgstr "Supporto per l'attivazione D-Bus"
+
+#: data/re.sonny.Junction.metainfo.xml:177
+msgid "Use libadwaita"
+msgstr "Usa libadwaita"
+
+#: data/re.sonny.Junction.metainfo.xml:184
+msgid "Fix for missing applications"
+msgstr "Corrette le applicazioni mancanti"
+
+#: data/re.sonny.Junction.metainfo.xml:185
+msgid "Add a Shortcuts window - accessible with <Ctrl>?"
+msgstr "Aggiunta una finestra delle scorciatoie, accessibile con <Ctrl>?"
+
+#: data/re.sonny.Junction.metainfo.xml:191
+msgid "This is the first release of Junction. We hope you like it."
+msgstr "Questa è la prima versione di Junction. Speriamo che ti piaccia."
+
+#: src/Entry.js:23
+msgid "This site has no security. An attacker could see any information you send, or control the content that you see."
+msgstr "Questo sito non è protetto. Un utente malintenzionato potrebbe vedere tutte le informazioni che invii o controllare il contenuto che vedi."
+
+#: src/AppButton.js:167
+msgid "Open Location"
+msgstr "Apri posizione"
+
+#: src/AppButton.js:168
+msgid "View File in File Manager"
+msgstr "Mostra il file nel gestore di file"
+
+#: src/window.blp:32 src/window.blp:65
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: src/window.blp:94
+msgid "Show App Names"
+msgstr "Mostra i nomi delle applicazioni"
+
+#: src/window.blp:99 src/ShortcutsWindow.blp:15
+msgid "Copy to Clipboard"
+msgstr "Copia negli appunti"
+
+#: src/window.blp:106 src/ShortcutsWindow.blp:42
+msgid "Keyboard Shortcuts"
+msgstr "Scorciatoie da tastiera"
+
+#: src/window.blp:111 src/welcome.blp:16
+msgid "About Junction"
+msgstr "Informazioni su Junction"
+
+#: src/welcome.blp:35
+msgid "Test Junction"
+msgstr "Prova Junction"
+
+#: src/welcome.blp:42
+msgid "Set Junction as default for Web"
+msgstr "Imposta Junction come predefinito per il Web"
+
+#. TRANSLATORS: eg. 'Translator Name <your.email@domain.com>' or 'Translator Name https://website.example'
+#: src/about.js:56
+msgid "translator-credits"
+msgstr "Albano Battistella <albano_battistella@hotmail.com>"
+
+#: src/ShortcutsWindow.blp:10
+msgid "Discard and close"
+msgstr "Scarta e chiudi"
+
+#: src/ShortcutsWindow.blp:20
+msgid "Select next/previous application"
+msgstr "Seleziona l'applicazione successiva/precedente"
+
+#: src/ShortcutsWindow.blp:25
+msgid "Open with selected application"
+msgstr "Apri con l'applicazione selezionata"
+
+#: src/ShortcutsWindow.blp:30
+msgid "Open with selected application and stay active"
+msgstr "Apri con l'applicazione selezionata e resta aperto"
+
+#: src/ShortcutsWindow.blp:35
+msgid "Open with application at position"
+msgstr "Apri con l'applicazione alla posizione"
+
+#: src/ShortcutsWindow.blp:47
+msgid "Quit"
+msgstr "Esci"
+
+#: src/application.js:99
+msgid "Run Junction in the background."
+msgstr "Esegui Junction in background."
