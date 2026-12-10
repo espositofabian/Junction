@@ -7,7 +7,19 @@
   background: none;
   background-color: @popover_bg_color;
   border: none;
-  box-shadow: none;
+  /* libadwaita-like window shadow, plus a hairline outline for dark styles */
+  box-shadow:
+    0 0 0 1px alpha(black, 0.08),
+    0 2px 8px 2px alpha(black, 0.13),
+    0 3px 20px 10px alpha(black, 0.09),
+    0 6px 32px 16px alpha(black, 0.04);
+}
+
+.main:backdrop {
+  box-shadow:
+    0 0 0 1px alpha(black, 0.06),
+    0 2px 6px 2px alpha(black, 0.07),
+    0 2px 12px 4px alpha(black, 0.04);
 }
 
 .main.tiled,
@@ -18,6 +30,7 @@
 .main.maximized,
 .main.fullscreen {
   border-radius: 0;
+  box-shadow: none;
 }
 
 .main headerbar windowhandle > box {
